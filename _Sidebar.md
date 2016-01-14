@@ -1,1 +1,1 @@
-> > > `document-start` ^****__`//` to Your Sending Is Called Code is `Action/Control Figure`__****
+> > > `document-start` ^****__Controlation to Sending into Control is '/' or `//` to Your Sending Is Called Code is `Action/Control Figure`__****
